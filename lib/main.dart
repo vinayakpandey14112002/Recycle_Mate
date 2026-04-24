@@ -14,6 +14,7 @@ import 'package:flutter_green/pages/points.dart';
 import 'package:flutter_green/pages/profile.dart';
 import 'package:flutter_green/pages/uploading_items.dart';
 import 'package:flutter_green/pages/welcome_page.dart';
+import 'package:flutter_green/role_selection.dart';
 import 'package:flutter_green/services/auth.dart';
 
 import 'Admin/admin_profile.dart';
@@ -66,7 +67,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: CollectorAuthPage(),
+      home: const RoleSelection(),
 
     );
   }
