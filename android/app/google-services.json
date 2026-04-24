@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "556017815286",
+    "project_id": "fluttergreen-5a574",
+    "storage_bucket": "fluttergreen-5a574.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556017815286:android:182d3d066da5c0dee6e6d7",
+        "android_client_info": {
+          "package_name": "com.example.flutter_green"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKhE6AD4wRCSixk7vvvZHoOwuRNWdUEQo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
