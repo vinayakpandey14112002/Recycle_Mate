@@ -19,78 +19,83 @@ class RoleSelection extends StatelessWidget {
           ),
         ),
         child: SafeArea(
-          child: Column(
-            children: [
-              const SizedBox(height: 60),
-              // Logo ya Title
-              const Icon(
-                Icons.recycling,
-                size: 80,
-                color: Colors.white,
+          child: SingleChildScrollView(
+            child: Padding(
+              padding: const EdgeInsets.symmetric(vertical: 40),
+              child: Column(
+                children: [
+                  const SizedBox(height: 60),
+                  // Logo ya Title
+                  const Icon(
+                    Icons.recycling,
+                    size: 80,
+                    color: Colors.white,
+                  ),
+                  const SizedBox(height: 20),
+                  const Text(
+                    'Recycle Mate',
+                    style: TextStyle(
+                      fontSize: 32,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
+                  const SizedBox(height: 20),
+                  const Text(
+                    'Choose your role to continue',
+                    style: TextStyle(
+                      fontSize: 16,
+                      color: Colors.white70,
+                    ),
+                  ),
+                  const SizedBox(height: 60),
+                  // User Card
+                  _buildRoleCard(
+                    context: context,
+                    title: 'User',
+                    subtitle: 'Request pickup, earn points',
+                    icon: Icons.person,
+                    color: Colors.blue,
+                    onTap: () {
+                      Navigator.pushReplacement(
+                        context,
+                        MaterialPageRoute(builder: (context) => const Login()),
+                      );
+                    },
+                  ),
+                  const SizedBox(height: 20),
+                  // Admin Card
+                  _buildRoleCard(
+                    context: context,
+                    title: 'Admin',
+                    subtitle: 'Manage users, collector, requests',
+                    icon: Icons.admin_panel_settings,
+                    color: Colors.red,
+                    onTap: () {
+                      Navigator.pushReplacement(
+                        context,
+                        MaterialPageRoute(builder: (context) => const HomeAdmin()),
+                      );
+                    },
+                  ),
+                  const SizedBox(height: 20),
+                  // Collector Card
+                  _buildRoleCard(
+                    context: context,
+                    title: 'Collector',
+                    subtitle: 'Pickup waste, complete requests',
+                    icon: Icons.delivery_dining,
+                    color: Colors.orange,
+                    onTap: () {
+                      Navigator.pushReplacement(
+                        context,
+                        MaterialPageRoute(builder: (context) => const CollectorAuthPage()),
+                      );
+                    },
+                  ),
+                ],
               ),
-              const SizedBox(height: 20),
-              const Text(
-                'Recycle Mate',
-                style: TextStyle(
-                  fontSize: 32,
-                  fontWeight: FontWeight.bold,
-                  color: Colors.white,
-                ),
-              ),
-              const SizedBox(height: 20),
-              const Text(
-                'Choose your role to continue',
-                style: TextStyle(
-                  fontSize: 16,
-                  color: Colors.white70,
-                ),
-              ),
-              const SizedBox(height: 60),
-              // User Card
-              _buildRoleCard(
-                context: context,
-                title: 'User',
-                subtitle: 'Request pickup, earn points',
-                icon: Icons.person,
-                color: Colors.blue,
-                onTap: () {
-                  Navigator.pushReplacement(
-                    context,
-                    MaterialPageRoute(builder: (context) => const Login()),
-                  );
-                },
-              ),
-              const SizedBox(height: 20),
-              // Admin Card
-              _buildRoleCard(
-                context: context,
-                title: 'Admin',
-                subtitle: 'Manage users, collector, requests',
-                icon: Icons.admin_panel_settings,
-                color: Colors.red,
-                onTap: () {
-                  Navigator.pushReplacement(
-                    context,
-                    MaterialPageRoute(builder: (context) => const HomeAdmin()),
-                  );
-                },
-              ),
-              const SizedBox(height: 20),
-              // Collector Card
-              _buildRoleCard(
-                context: context,
-                title: 'Collector',
-                subtitle: 'Pickup waste, complete requests',
-                icon: Icons.delivery_dining,
-                color: Colors.orange,
-                onTap: () {
-                  Navigator.pushReplacement(
-                    context,
-                    MaterialPageRoute(builder: (context) => const CollectorAuthPage()),
-                  );
-                },
-              ),
-            ],
+            ),
           ),
         ),
       ),
